@@ -11,7 +11,7 @@ Now do this before running the program:
 
 0. Clone this GIT Repository
 ```bash
-git clone https://github.com/grobo021/holiday-homework
+git clone https://github.com/the-carbon-matrix/inventory-management-system
 ```
 
 1. Create a .venv environment
